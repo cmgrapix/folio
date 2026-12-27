@@ -86,7 +86,7 @@ const CONFIG = {
     },
      {
       company: 'The Law Offices of Sergio Siderman - LA Office',
-      position: 'Legal Assistant / Paralegal',
+      position: 'Legal Assistant/Paralegal',
       from: 'January 2024',
       to: 'June 2026',
     },
@@ -98,7 +98,7 @@ const CONFIG = {
     },
     {
       company: 'Martinez Jewelry',
-      position: 'Photo Editor, Data Entry, IT Specialist',
+      position: 'Photo Editor | Data Entry | IT Specialist',
       from: 'June 2017',
       to: 'March 2023',
     },
@@ -128,7 +128,7 @@ const CONFIG = {
   educations: [
     {
       institution: 'California State University Los Angeles',
-      degree: 'Graphic Design / Visual Communications',
+      degree: 'Graphic Design',
       from: '2011',
       to: '2016',
     },
