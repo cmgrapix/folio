@@ -84,11 +84,17 @@ const CONFIG = {
       from: 'June 2026',
       to: 'Present',
     },
+     {
+      company: 'The Law Offices of Sergio Siderman - LA Office',
+      position: 'Legal Assistant / Paralegal',
+      from: 'January 2024',
+      to: 'June 2026',
+    },
     {
       company: 'The Law Offices of Sergio Siderman - LA Office',
-      position: 'Legal Assistant',
+      position: 'FOIA Processor',
       from: 'April 2023',
-      to: 'June 2026',
+      to: 'January 2024',
     },
     {
       company: 'Martinez Jewelry',
