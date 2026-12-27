@@ -103,6 +103,12 @@ const CONFIG = {
       to: 'March 2023',
     },
     {
+      company: 'United Latin Services',
+      position: 'Personal Assistant',
+      from: 'June 2017',
+      to: 'Feburary 2020',
+    },
+    {
       company: 'NTS Creative Group',
       position: 'Intern',
       from: 'March 2017',
