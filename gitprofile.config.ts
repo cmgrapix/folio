@@ -128,7 +128,7 @@ const CONFIG = {
   educations: [
     {
       institution: 'California State University Los Angeles',
-      degree: 'Graphic Design',
+      degree: 'Graphic Design / Visual Communications',
       from: '2011',
       to: '2016',
     },
